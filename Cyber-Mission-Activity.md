@@ -17,3 +17,44 @@
 
 
 
+## Deliverable two
+
+1. What indicators helped you spot intrusions?
+> Username, time, frequency, location, and type of action
+2. How effective were your detection and response strategies?
+> The detection strategies were decently effective.  However, without more information on authorized users or what activity they should regularly perform it was difficult to make accurate determinations.
+3. Did you face false positives or negatives? What was their impact on usability?
+>  False positives negatively impacted usability as they resulted in denied requests that were actually authorized users.
+
+
+## Deliverable three Analyze
+
+1. Which techniques were most helpful in decrypting or understanding messages?
+2. What challenges did you face in extracting actionable intel?
+3. How did time constraints or complexity affect your decisions?
+
+## Deliverable four
+
+
+1. What investigative strategies helped locate the threat?
+> No investigate strategies were used.  The only activity in the challenge was decimal to binary conversion.
+2. Did you rely on pattern recognition, source analysis, or another method?
+> I relied on mental calculation to determine the binary number.
+3. How did urgency affect your approach?
+> Urgency required me to be more focused on the activity.
+
+
+
+## Deliverable five
+
+
+
+
+
+
+
+
+
+
+
+
