@@ -30,8 +30,11 @@
 ## Deliverable three Analyze
 
 1. Which techniques were most helpful in decrypting or understanding messages?
+> Wordle skills and using common english words.
 2. What challenges did you face in extracting actionable intel?
+> It was annoying to try and read words because of the way the cipher was formatted.
 3. How did time constraints or complexity affect your decisions?
+> No, I didn't come close to hitting any time constraints that impacted me.
 
 ## Deliverable four
 
