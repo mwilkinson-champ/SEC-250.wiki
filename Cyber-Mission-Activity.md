@@ -51,6 +51,12 @@
 ## Deliverable five
 
 
+1.How did you integrate knowledge and tactics from Protect, Defend, Analyze, and Strike?
+>The ultimate challenge combined each of these aspects into one simulation, thus I had to use the same tactics as from each part of the game.
+2.What was the most challenging aspect of this combined mission?
+> Making sure not to make false positives or go to fast and make the wrong decision.
+3.How would you improve your strategy if you could replay?
+> Focus on taking more time on the decisions.
 
 
 
