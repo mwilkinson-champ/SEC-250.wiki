@@ -12,23 +12,23 @@ Deliverable 1:
 
 Deliverable 2:
 
-`	`![](Aspose.Words.4ce31dff-7dea-4248-8869-297912ce81e7.001.png)
+
 
 Deliverable 3 & 4:
 
-![](Aspose.Words.4ce31dff-7dea-4248-8869-297912ce81e7.002.png)
+
 
 Deliverable 5:
 
 |Time|Source IP|Action|Result|Log|Notes|
 | :- | :- | :- | :- | :- | :- |
-|13:51:42|10\.0.17.47|GET /web1.html|Allow|IIS||
-|13:51:44|10\.0.17.47|GET /web1.html|Allow|IIS||
-|13:51:45|10\.0.17.47|GET /web1.html|Allow|IIS||
-|13:52:01|10\.0.17.47|RDP Logon|Deny|RDP||
-|13:52:04|10\.0.17.47|RDP Logon|Deny|RDP||
-|13:52:06|10\.0.17.47|RDP Logon|Deny|RDP||
-|13:52:07|10\.0.17.47|RDP Logon|Allow|RDP||
+|13:51:42|10\.0.17.47|GET /web1.html|Allow|IIS| Successful web request from user|
+|13:51:44|10\.0.17.47|GET /web1.html|Allow|IIS|^|
+|13:51:45|10\.0.17.47|GET /web1.html|Allow|IIS|^|
+|13:52:01|10\.0.17.47|RDP Logon|Deny|RDP| Failed RDP attempt from user|
+|13:52:04|10\.0.17.47|RDP Logon|Deny|RDP|^|
+|13:52:06|10\.0.17.47|RDP Logon|Deny|RDP|^|
+|13:52:07|10\.0.17.47|RDP Logon|Allow|RDP| Successful RDP login from user|
 |13:52:43|localhost|GET /web1.html|Allow|IIS|Remote user RDP’ed in and accessed website locally|
 |||||||
 |||||||
