@@ -39,22 +39,22 @@ Deliverable 6
 
 What activity shows up in IIS logs but NOT in Event Viewer?
 
-IIS logs contain successful requests to the web server which do not appear in Event Viewer.
+> IIS logs contain successful requests to the web server which do not appear in Event Viewer.
 
 What activity shows up in Event Viewer but NOT in IIS logs?
 
-RDP attempts (and other login attempts).
+> RDP attempts (and other login attempts).
 
 Which neighbor's blocked web attempts appear in your logs? Why?
 
-Neither neighbor’s blocked web attempts appear.  This is because they were blocked by the firewall.  Unfortunately, firewall logging was configured with Windows default settings that don’t log dropped packets.
+> Neither neighbor’s blocked web attempts appear.  This is because they were blocked by the firewall.  Unfortunately, firewall logging was configured with Windows default settings that don’t log dropped packets.
 
 If you saw 50 Event ID 4625 entries in 2 minutes, what would that indicate?
 
-50 events with ID 4625 directly means 50 failed login attempts.  Within two minutes this is highly indicative of a brute force attack.
+> 50 events with ID 4625 directly means 50 failed login attempts.  Within two minutes this is highly indicative of a brute force attack.
 
 How many failed login attempts before you'd investigate?
 
-The answer to this question depends on many factors such as organization size, time over which login occurs, and where these logins were coming from.  In our limited scope environment I would begin investigating after 3 consecutive failed attempts.
+> The answer to this question depends on many factors such as organization size, time over which login occurs, and where these logins were coming from.  In our limited scope environment I would begin investigating after 3 consecutive failed attempts.
 
 
