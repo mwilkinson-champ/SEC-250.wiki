@@ -12,10 +12,11 @@ Deliverable 1:
 
 Deliverable 2:
 
-
+<img width="516" height="284" alt="Aspose Words 4ce31dff-7dea-4248-8869-297912ce81e7 002" src="https://github.com/user-attachments/assets/db5f414a-c5e0-4a25-8d85-3098f0ea5d43" />
 
 Deliverable 3 & 4:
 
+<img width="538" height="81" alt="Aspose Words 4ce31dff-7dea-4248-8869-297912ce81e7 001" src="https://github.com/user-attachments/assets/39519911-bd74-41bf-8875-86cdca85a695" />
 
 
 Deliverable 5:
