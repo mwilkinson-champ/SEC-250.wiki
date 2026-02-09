@@ -80,7 +80,21 @@ This could be fixed by better input sanitization and better output of snippets.
 ***
 
 
+### Information Disclosure
 
+Method: Looking through the files for the application there is a debug page still present 
+<img width="685" height="39" alt="{1D53B82A-5E28-4968-BFE1-FDE93804E550}" src="https://github.com/user-attachments/assets/5d5b07b5-eb92-4630-a0b9-f68fc3bebf61" />
+
+
+Result: 
+<img width="953" height="886" alt="{78AB338A-5647-4FE9-A623-8E2BB26BF773}" src="https://github.com/user-attachments/assets/0bb7aaca-410f-4dab-987d-fabbf48aa180" />
+
+
+This would be considered Insecure Design in the OWASP top 10.  
+
+This would allow an attacker to dump the entire database, including user accounts and personal information, unauthenticated.
+
+This would be fixed by removing the file as it isn't needed in production.
 
 
 
