@@ -60,8 +60,24 @@ This could be fixed by validating the request needing admin access is performed 
 ***
 
 
+### Stored XSS
+
+Method: There are other tags that let us use javascript in html without needing to use "<script> 
+<img width="633" height="254" alt="{92C21CD9-417D-4123-B70C-25D002D150C7}" src="https://github.com/user-attachments/assets/556a1d3c-a767-476a-b73f-8dd2efddb235" />
 
 
+Result: 
+<img width="615" height="166" alt="{275DFE7A-AB48-489F-913A-32BBC63600DB}" src="https://github.com/user-attachments/assets/1daecf00-5fc9-40ff-8612-672362be0887" />
+
+
+This would fall into the injection category of the Owasp top 10 since we are injecting javascript code.
+
+This would allow an attacker to store JavaScript on the site that executes anytime a user visits the page.
+
+This could be fixed by better input sanitization and better output of snippets.
+
+
+***
 
 
 
