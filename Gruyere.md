@@ -22,7 +22,7 @@ Better handling of errors on the website.
 
 ***
 
-### Elevation of privilege
+### Cookie Manipulation
 
 Create account to trick cookie parsing: 
 <img width="781" height="383" alt="{AE5AF441-76C1-4F92-9E80-07C56AF3B0FA}" src="https://github.com/user-attachments/assets/7f3fc9b5-95fe-41e0-b8f7-21e20198bac2" />
@@ -36,6 +36,25 @@ This would count as Broken Access Control since I bypassed access control by usi
 This would allow anyone who can create an account to make an Admin account.
 
 I would fix this by encoding the username before it goes into the cookie.
+
+***
+
+### Elevation of privilege
+
+Adding is_admin=True to the request performed when clicking the update profile button (can be obtained through inspect element -> Network tab)
+<img width="1524" height="98" alt="{CED0A6A3-F09C-44D0-A161-196677F52CAA}" src="https://github.com/user-attachments/assets/d48ad54c-6df6-4dfe-9037-76f238e6294f" />
+
+
+Result:
+Signing out and back in results in admin access 
+<img width="410" height="93" alt="{47495133-DEB3-40CA-B3B0-73C7289E4256}" src="https://github.com/user-attachments/assets/1482a93f-b386-4825-bc6d-4ecd61e20b1d" />
+
+
+This would count as Broken Access Control since it allows non admin users to perform admin level operations by specifying the request.
+
+This would allow any standard user to become an Administrator user and have access to the whole site.
+
+This could be fixed by validating the request needing admin access is performed by a user who actually is admin.
 
 
 ***
