@@ -102,7 +102,16 @@ This would be fixed by removing the file as it isn't needed in production.
 
 ### DOS
 
+Method: Can access and send request to /quitserver unauthenticated and it still works
 
+Result: 
+<img width="837" height="121" alt="image" src="https://github.com/user-attachments/assets/855f9d81-7971-4f99-b3ba-ebae1cbae988" />
+
+This would qualify as Broken Access Control under the OWASP top 10.
+
+This allows anyone to shutdown the server whenever they wanted.
+
+This would be fixed by adding checks on the backend to determine if the user signed in is authorized to shutdown the server.
 
 
 
