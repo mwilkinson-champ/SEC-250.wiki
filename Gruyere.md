@@ -114,6 +114,21 @@ This allows anyone to shutdown the server whenever they wanted.
 This would be fixed by adding checks on the backend to determine if the user signed in is authorized to shutdown the server.
 
 
+***
+
+### XSRF Cross-site request forgery
+
+Method: Getting a user to visit the link to delete a snippet.  Could be made as user icon to trigger when viewing page.
+<img width="987" height="60" alt="image" src="https://github.com/user-attachments/assets/7b795d59-279d-4daa-9b15-68421b70150f" />
+
+Result: Deletes one of their snippets!
+
+This would count as software and data integrity failure. This is because the software allows us to hide this link in the website and allows a user to trigger it from visiting another page that has our user icon.
+
+This allows an attacker to significantly compromise the integrity of the server and make snippets seemingly randomly delete.
+
+This would be fixed by making it a post request and preventing the user from hiding GET requests on their user account.
+
 
 
 
