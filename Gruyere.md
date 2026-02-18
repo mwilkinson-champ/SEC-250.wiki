@@ -150,9 +150,25 @@ This would be fixed by banning the username private_snippet and redesigning the 
 
 ***
 
+### Ajax Phishing
+
+Method: Creating a user with the same name as the right menu and publishing a snippet allows us to replace the menu.
+<img width="647" height="225" alt="image" src="https://github.com/user-attachments/assets/2918756c-2473-4dc1-8b75-cd816bc69d56" />
+
+Result: Sign in and Sign up link is replaced with a redirect to facebook
+<img width="662" height="434" alt="image" src="https://github.com/user-attachments/assets/67b2e887-e7a0-4822-8801-8ec5e58f90f8" />
+
+
+This would be classified as Insecure Design in the OWASP top 10 model.  
+
+This attack allows an attacker to hijack the links for Sign in and Sign up and redirect users on a trusted/secure website to a non-trusted one without their knowledge.
+
+This would be fixed by encoding usernames or adding a prefix to prevent them from colliding with DOM objects.
+
+
+***
+
 ###
-
-
 
 
 
