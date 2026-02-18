@@ -131,7 +131,26 @@ This would be fixed by making it a post request and preventing the user from hid
 
 
 
+***
 
+### AJAX DOS
+
+Method: Creating a snippet under a new user private_snippet.  Tricks JSON as it is very poorly designed. 
+<img width="1569" height="311" alt="image" src="https://github.com/user-attachments/assets/18b9590b-7caf-46ee-8b8e-0a03de730158" />
+
+
+
+Result: Only private snippet visible by any user (after hitting refresh) is the one from the private_snippet user.
+
+This would be considered Software and Data Integrity failures in the OWASP top 10.  This is because the JSON can be hijacked due to poor design.
+
+This would allow an attacker to control what snippet users see, thus giving them a way to perform XSS attacks.
+
+This would be fixed by banning the username private_snippet and redesigning the JSON structure to prevent duplicate key values.
+
+***
+
+###
 
 
 
