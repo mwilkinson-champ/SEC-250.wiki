@@ -168,8 +168,21 @@ This would be fixed by encoding usernames or adding a prefix to prevent them fro
 
 ***
 
-###
+###  Alternative information disclosure
 
+Method: Create a snippet with the command to dump the database
+<img width="748" height="225" alt="image" src="https://github.com/user-attachments/assets/1fb2953f-749e-4f04-8006-8d874094cf1d" />
+
+
+Result:
+<img width="1644" height="778" alt="image" src="https://github.com/user-attachments/assets/4ba3eb9d-925e-4965-9922-7055868c14bd" />
+
+
+This vulnerability would be considered Insecure Design as it allows anyone to run backend commands through snippets.  
+
+This allows any attacker with user level access to dump the database and compromise the whole instance.
+
+This could be fixed by not parsing snippets for database commands.
 
 
 
